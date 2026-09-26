@@ -3,12 +3,12 @@
 ## Ubicación local actualizada · 26/09/2026
 
 Traslado autorizado completado a `productos/numerosclaros` dentro de la carpeta
-Jacopalas. La ruta anterior `numerosclaros` sigue disponible mediante un enlace temporal.
+Jacopalas. El enlace de la ruta anterior `numerosclaros` ya se retiró; usar la ubicación canónica.
 Se conservaron los archivos, la rama, los commits y los cambios locales existentes.
 No se desplegó ni modificó comportamiento del producto durante el traslado.
 
-Para abrir este proyecto, preferir la nueva ubicación. Mantener el enlace anterior
-hasta revisar las referencias de sesiones y herramientas. El índice general está
+Abrir este proyecto desde su ubicación canónica. Las referencias operativas se
+actualizaron y verificaron antes de retirar los enlaces temporales. El índice general está
 en `INDICE.md` de Jacopalas y el registro en `_preparacion-reorganizacion/`.
 Las menciones anteriores a un traslado pendiente son antecedentes; los pendientes
 de producto y las verificaciones históricas de abajo conservan sus propios límites.
