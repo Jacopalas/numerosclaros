@@ -9,7 +9,7 @@ No se desplegó ni modificó comportamiento del producto durante el traslado.
 
 Abrir este proyecto desde su ubicación canónica. Las referencias operativas se
 actualizaron y verificaron antes de retirar los enlaces temporales. El índice general está
-en `INDICE.md` de Jacopalas y el registro en `_preparacion-reorganizacion/`.
+en `INDICE.md` de Jacopalas y el registro en `~/Backups/reorganizacion-2026-09-26/`.
 Las menciones anteriores a un traslado pendiente son antecedentes; los pendientes
 de producto y las verificaciones históricas de abajo conservan sus propios límites.
 
